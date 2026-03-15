@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>IVSKA Sync</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="app">
+
+<div class="header">
+IVSKA Sync
+</div>
+
+<div id="messages" class="chat"></div>
+
+<div class="inputBar">
+
+<label for="file" class="fileBtn">+</label>
+
+<input type="file" id="file" hidden>
+
+<input id="text" placeholder="Type message">
+
+<button id="sendBtn">Send</button>
+
+</div>
+
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="app.js"></script>
+
+</body>
+
+</html>
